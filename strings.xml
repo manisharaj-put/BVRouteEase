@@ -1,0 +1,306 @@
+<resources>
+
+
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="signup">Signup</string>
+    <string name="forget_password">Forget Password?</string>
+    <string name="login_to_your_account">Login to your Account</string>
+    <string name="bvrouteease">BVrouteEase</string>
+
+    <string name="Login">Login</string>
+    <string name="phone_no">phone no\n<font color="#FF0000">*</font></string>
+    <string name="book_e_rickshaw">book_e_rickshaw</string>
+    <string name="to_bvrouteease">to_bvrouteease</string>
+    <string name="track_meta">track_meta</string>
+    <string name="welcome">welcome</string>
+    <string name="enter_phone_no">Enter Phone no <font color="#FF0000">*</font></string>
+    <string name="enter_otp">Enter OTP<font color="#FF0000">*</font></string>
+    <string name="resend_otp">Resend OTP</string>
+    <string name="account_recovery">Account Recovery</string>
+    <string name="confirm">Confirm</string>
+    <string name="to_bvrouteeasee">to bvrouteease</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_password">confirm password</string>
+    <string name="new_passwordd">New Password<font color="#FF0000">*</font></string>
+    <string name="confirm_passwordd">Confirm Password<font color="#FF0000">*</font></string>
+    <string name="ok">OK</string>
+    <string name="book_e_rickshaww">Book E-Rickshaw</string>
+    <string name="track_metaa">track meta</string>
+    <string name="send">Send</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+
+
+    <string name="app_name">BVRouteEase</string>
+    <string name="SignUp_To_BVrouteEase">SignUp To\n BVrouteEase</string>
+    <string name="first_name">First Name<font color="#FF0000">*</font></string>
+    <string name="middle_name">Middle Name</string>
+    <string name="last_name">Last Name<font color="#FF0000">*</font></string>
+    <string name="smart_id">Smart Card-ID<font color="#FF0000">*</font></string>
+    <string name="village">Village/Town<font color="#FF0000">*</font></string>
+    <string name="city">City<font color="#FF0000">*</font></string>
+    <string name="phone">Phone Number<font color="#FF0000">*</font></string>
+    <string name="password">Password<font color="#FF0000">*</font></string>
+    <string name="cpassword">Confirm Password</string>
+    <string name="signupbtn">Sign-Up</string>
+    <string name="resident">Resident Type<font color="#FF0000">*</font></string>
+    <string name="gender">Gender</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+    <!-- Cities -->
+    <string-array name="cities">
+        <item>Jaipur</item>
+        <item>Jodhpur</item>
+        <item>Udaipur</item>
+        <item>Kota</item>
+        <item>Ajmer</item>
+        <item>Bikaner</item>
+        <item>Alwar</item>
+        <item>Bharatpur</item>
+        <item>Sikar</item>
+        <item>Pali</item>
+        <item>Ganganagar</item>
+        <item>Hanumangarh</item>
+        <item>Churu</item>
+        <item>Jhunjhunu</item>
+        <item>Barmer</item>
+        <item>Jaisalmer</item>
+        <item>Nagaur</item>
+        <item>Tonk</item>
+        <item>Bhilwara</item>
+        <item>Rajsamand</item>
+        <item>Dausa</item>
+        <item>Karauli</item>
+    </string-array>
+    <!-- Jaipur -->
+    <string-array name="jaipur_villages">
+        <item>Sanganer</item>
+        <item>Chomu</item>
+        <item>Bagru</item>
+    </string-array>
+
+    <!-- Jodhpur -->
+    <string-array name="jodhpur_villages">
+        <item>Osian</item>
+        <item>Bilara</item>
+        <item>Phalodi</item>
+    </string-array>
+
+    <!-- Udaipur -->
+    <string-array name="udaipur_villages">
+        <item>Girwa</item>
+        <item>Salumbar</item>
+        <item>Gogunda</item>
+    </string-array>
+
+    <!-- Kota -->
+    <string-array name="kota_villages">
+        <item>Ramganjmandi</item>
+        <item>Sangod</item>
+        <item>Itawa</item>
+    </string-array>
+
+    <!-- Ajmer -->
+    <string-array name="ajmer_villages">
+        <item>Kishangarh</item>
+        <item>Beawar</item>
+        <item>Pushkar</item>
+    </string-array>
+
+    <!-- Bikaner -->
+    <string-array name="bikaner_villages">
+        <item>Nokha</item>
+        <item>Deshnok</item>
+        <item>Lunkaransar</item>
+    </string-array>
+
+    <!-- Alwar -->
+    <string-array name="alwar_villages">
+        <item>Behror</item>
+        <item>Tijara</item>
+        <item>Khairthal</item>
+    </string-array>
+
+    <!-- Bharatpur -->
+    <string-array name="bharatpur_villages">
+        <item>Deeg</item>
+        <item>Kaman</item>
+        <item>Nadbai</item>
+    </string-array>
+
+    <!-- Sikar -->
+    <string-array name="sikar_villages">
+        <item>Lachhmangarh</item>
+        <item>Fatehpur</item>
+        <item>Neem Ka Thana</item>
+    </string-array>
+
+    <!-- Pali -->
+    <string-array name="pali_villages">
+        <item>Sojat</item>
+        <item>Bali</item>
+        <item>Marwar Junction</item>
+    </string-array>
+
+    <!-- Ganganagar -->
+    <string-array name="ganganagar_villages">
+        <item>Raisinghnagar</item>
+        <item>Padampur</item>
+        <item>Suratgarh</item>
+    </string-array>
+
+    <!-- Hanumangarh -->
+    <string-array name="hanumangarh_villages">
+        <item>Pilibanga</item>
+        <item>Nohar</item>
+        <item>Bhadra</item>
+    </string-array>
+
+    <!-- Churu -->
+    <string-array name="churu_villages">
+        <item>Ratangarh</item>
+        <item>Sardarshahar</item>
+        <item>Taranagar</item>
+    </string-array>
+
+    <!-- Jhunjhunu -->
+    <string-array name="jhunjhunu_villages">
+        <item>Nawalgarh</item>
+        <item>Pilani</item>
+        <item>Chirawa</item>
+    </string-array>
+
+    <!-- Barmer -->
+    <string-array name="barmer_villages">
+        <item>Balotra</item>
+        <item>Gudamalani</item>
+        <item>Chohtan</item>
+    </string-array>
+
+    <!-- Jaisalmer -->
+    <string-array name="jaisalmer_villages">
+        <item>Pokaran</item>
+        <item>Ramgarh</item>
+        <item>Fatehgarh</item>
+    </string-array>
+
+    <!-- Nagaur -->
+    <string-array name="nagaur_villages">
+        <item>Ladnun</item>
+        <item>Didwana</item>
+        <item>Merta City</item>
+    </string-array>
+
+    <!-- Tonk -->
+    <string-array name="tonk_villages">
+        <item>Chooriya</item>
+        <item>Jodhpuria</item>
+        <item>Niwai</item>
+        <item>Devpura</item>
+        <item>Mandawar</item>
+        <item>Banetha</item>
+        <item>Jhilai</item>
+    </string-array>
+
+    <!-- Bhilwara -->
+    <string-array name="bhilwara_villages">
+        <item>Mandalgarh</item>
+        <item>Shahpura</item>
+        <item>Gangapur</item>
+    </string-array>
+
+    <!-- Rajsamand -->
+    <string-array name="rajsamand_villages">
+        <item>Nathdwara</item>
+        <item>Kumbhalgarh</item>
+        <item>Amet</item>
+    </string-array>
+
+    <!-- Dausa -->
+    <string-array name="dausa_villages">
+        <item>Lalsot</item>
+        <item>Bandikui</item>
+        <item>Mahwa</item>
+    </string-array>
+
+    <!-- Karauli -->
+    <string-array name="karauli_villages">
+        <item>Hindaun</item>
+        <item>Mandrayal</item>
+        <item>Sapotra</item>
+    </string-array>
+
+
+    <string name="pickup_location">PickUP Location</string>
+
+    <string name="drop_location">Drop Location</string>
+    <string name="signup_as_driver">SignUP as Driver</string>
+
+    <string name="phone_number">Phone Number</string>
+
+    <string name="next">Next</string>
+    <string name="SIGNUP">SIGNUP</string>
+
+    <string name="BvrouteEase">BVrouteEase</string>
+
+    <string name="signup_as_resident">SignUp as Resident</string>
+    <string name="confirm_ride">Confirm Ride</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="you_have_to_pay_total_amount">You have to Pay Total Amount:</string>
+    <string name="cash">CASH</string>
+    <string name="qr">QR</string>
+    <string name="select_payment_mode">Select Payment Mode</string>
+    <string name="name">Name</string>
+    <string name="signup_to_bvrouteease">SignUp To BVrouteEase</string>
+    <string name="f_name">First_name</string>
+
+    <string name="l_name">Last_name</string>
+    <string name="m_name">Middle_name</string>
+    <string name="pass">Password</string>
+    <string name="contact">Phone</string>
+    <string name="smartcard_id">Smart_id</string>
+    <string name="vill">Village</string>
+    <string-array name="resident_types">
+        <item>Teaching Staff</item>
+        <item>Non- Teaching Staff</item>
+        <item>Student</item>
+        <item>Others(Ex: Parents ,Locals ,Villagers)</item>
+    </string-array>
+
+    <string name="select_ride">Select Ride</string>
+
+
+    <string name="back">Back</string>
+    <string name="profile_icon">profile</string>
+    <string name="available_rides">Available Rides</string>
+    <string name="track">Track Meta</string>
+    <string name="pickup">Pickup Location</string>
+    <string name="drop">Drop Location </string>
+    <string name="pickup_text">Pickup: %1$s</string>
+    <string name="destination_text">Destination: %1$s</string>
+    <string name="time_text">Time: %1$s</string>
+    <string name="route_not_found">Route not found</string>
+    <string name="next1">Next</string>
+    <string name="old_market_main_gate"><![CDATA[Old Market → Main Gate]]></string>
+    <string name="main_gate_old_market"><![CDATA[Main Gate → Old Market]]></string>
+    <string name="alaya_sthanam"><![CDATA[Alaya -> Sthanam]]></string>
+    <string name="sthanam_alaya"><![CDATA[Sthanam -> Alaya]]></string>
+    <string name="select_route">Select Route</string>
+
+    <string name="go_back">Go back</string>
+    <string name="search_route">Search route</string>
+
+    <string name="todo">TODO</string>
+
+    <string name="pickup_txt">Pickup: %1$s</string>
+    <string name="destination_txt">Destination: %1$s</string>
+    <string name="time_txt">ETA: %1$d mins</string>
+    <string name="distance_text">Distance: %1$.2f km</string>
+
+    <string name="select_rides">Select Ride</string>
+    <string name="confirm_rides">Confirm</string>
+    <string name="cancel_ride">Cancel</string>
+
+
+</resources>

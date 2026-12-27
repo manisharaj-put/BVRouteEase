@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/bvrouteease"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BVrouteEase"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".Resident_int_detail"
+            android:exported="true" />
+        <activity
+            android:name=".driver_int_detail"
+            android:exported="true" />
+        <activity
+            android:name=".meta_track"
+            android:exported="true" />
+        <activity
+            android:name=".Route"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".resident_signup"
+            android:exported="true" />
+        <activity
+            android:name=".driver_register"
+            android:exported="true" />
+        <activity
+            android:name=".password"
+            android:exported="true" />
+        <activity
+            android:name=".otp"
+            android:exported="true" />
+        <activity
+            android:name=".studentdashboard"
+            android:exported="true" />
+        <activity
+            android:name=".login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".RideItems"
+            android:exported="true"
+            tools:ignore="Instantiatable" />
+        <activity
+            android:name=".E_rickshaw"
+            android:exported="true" />
+        <activity
+            android:name=".driver_dashboard"
+            android:exported="true" />
+    </application>
+
+</manifest>
